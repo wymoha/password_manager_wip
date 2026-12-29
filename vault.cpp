@@ -14,10 +14,10 @@ Vault load() {
         return datamap;
     }
 
-    while (getline(file, buffer)) {
+    while (getline(file, title,'\x1F')) {
         getline(file, title, '\x1F');
         getline(file, temp_vault.username, '\x1F');
-        getline(file, temp_vault.password, '\x1F');
+        getline(file, temp_vault.password, '\n');
         datamap[title] = {temp_vault};
 
         file.close();
@@ -35,7 +35,6 @@ bool save(const Vault& datamap) {
 
     for (const auto& [site, entry] : datamap) {
         file << site << '\x1F' << entry.username << '\x1F' << entry.password << "\n";
-        file.close();
     }
     return true;
 }
