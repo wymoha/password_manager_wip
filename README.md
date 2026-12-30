@@ -51,12 +51,10 @@ Entries are written to `file.csv` in the folder you run the program from. Despit
 | `vault.hpp`, `vault.cpp` | The data: load, save, add, search, remove |
 | `ui.hpp`, `ui.cpp` | Terminal interface |
 
-## Known issues
 
-- Saved entries are not yet restored correctly after a restart.
 
 ## To do
 
-- [ ] Fix loading and saving
+- [x] Fix loading and saving
 - [ ] Encrypt the stored file
 - [ ] Add a master password
